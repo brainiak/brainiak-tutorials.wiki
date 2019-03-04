@@ -26,7 +26,7 @@ You are successfully connected to the Scotty cluster. Congrats!
 
 Jupyter tunnels are wonderful things that allow you to run code on a cluster without the sluggishness of an interactive session. 
 
-1. Clone the BrainIAK Tutorials repo to your current directory, type `git clone labX-topic_of_that_week-your_github_id`
+1. Clone the BrainIAK Tutorials repo to your current directory, type `git clone https://github.com/brainiak/tutorials.git`
 
 2. Edit the `run_jupyter_slurm.sh` using a text editor (e.g. vim) and enter the modules you need to run BrainIAK on your cluster via the module load statements. 
 
