@@ -22,7 +22,7 @@ Are you sure you want to continue connecting (yes/no)?
 Type 'yes', press Enter, and continue to enter your password. 
 You are successfully connected to the Scotty cluster. Congrats!
 
-### Make sure you have the tutorials installed. If you do, proceed to [Jupyter Tunnel](#jupyter-tunnel)
+### Make sure you have the tutorials installed and scripts configured. If you have already completed this task, proceed to [Jupyter Tunnel](#jupyter-tunnel)
 
 1. Clone the BrainIAK Tutorials repo to your current directory, type `git clone https://github.com/brainiak/tutorials.git`
 
