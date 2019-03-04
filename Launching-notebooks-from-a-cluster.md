@@ -20,7 +20,7 @@ RSA key fingerprint is xxxxxxxxxxx.
 Are you sure you want to continue connecting (yes/no)?
 
 Type 'yes', press Enter, and continue to enter your password. 
-You are successfully connected to the Scotty cluster. Congrats!
+You are successfully connected to your cluster. Congrats!
 
 ### Make sure you have the tutorials installed and scripts configured. If you have already completed this task, proceed to [Jupyter Tunnel](#jupyter-tunnel)
 
