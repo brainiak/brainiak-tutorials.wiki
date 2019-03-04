@@ -1,4 +1,4 @@
-# Cluster access
+# Running notebooks from a cluster
 
 
 Make sure you have a userid on the and that it is activated. 
