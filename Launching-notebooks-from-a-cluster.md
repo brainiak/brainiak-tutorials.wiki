@@ -3,14 +3,14 @@
 
 Make sure you have a userid on the and that it is activated. 
 
-If you are working off-campus, you will need to setup a secure remote access VPN. Information on how to configure secure remote access can be found on your university/organizations IT webpage. 
+If you are working off-campus, you will need to setup a secure remote access VPN. Information on how to configure secure remote access can be found on your university/organization IT webpage. 
 
 **Windows Users** Follow the instructions in this video: https://github.com/NEU480/organization/blob/master/auditors/putty_jupyter.mp4
 
 **Mac Users**
 Try logging in for the first time. Open a terminal window and type:
 
->ssh netID@servername.university.edu  #Replace servername, university to what is relevant for your cluster
+>ssh netID@servername.university.edu  #Replace `servername`, `university` to what is relevant for your cluster
 
 You will be prompted for a password.  Enter you password and hit Enter. 
 If it is your first time logging into the cluster, you will see the following message. Don't be scared! 
@@ -22,13 +22,17 @@ Are you sure you want to continue connecting (yes/no)?
 Type 'yes', press Enter, and continue to enter your password. 
 You are successfully connected to the Scotty cluster. Congrats!
 
-### Instructions to set up a jupyter tunnel 
-
-Jupyter tunnels are wonderful things that allow you to run code on a cluster without the sluggishness of an interactive session. 
+### Make sure you have the tutorials installed. If you do, proceed to [Jupyter Tunnel](#jupyter-tunnel)
 
 1. Clone the BrainIAK Tutorials repo to your current directory, type `git clone https://github.com/brainiak/tutorials.git`
 
 2. Edit the `run_jupyter_slurm.sh` using a text editor (e.g. vim) and enter the modules you need to run BrainIAK on your cluster via the module load statements. 
+
+
+### Instructions to set up a jupyter tunnel  <a name="jupyter-tunnel"></a>
+
+Jupyter tunnels are wonderful things that allow you to run code on a cluster without the sluggishness of an interactive session. 
+
 
 3. *Start tunnel:* To initiate a tunnel, run the script:  `./run_jupyter_slurm.sh`. Note: this script will not run if you do not have execute permissions (execute the following command in the folder where you have the script stored: `chmod 711 run_jupyter_slurm.sh`). It will print out a bunch of information needed to open the jupyter tunnel (see screen shot below).
 ![](https://github.com/NEU480/organization/blob/master/auditors/Princeton_scotty.jpg)
