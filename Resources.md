@@ -1,3 +1,5 @@
+## This is a collection of helpful resources for learning GitHub, Python, Machine Learning, and fMRI.
+
 ### Git
 - <a href="https://services.github.com/on-demand/downloads/github-git-cheat-sheet/">cheat sheet</a>
 - <a href="https://learngitbranching.js.org/">interative tutorial</a>
