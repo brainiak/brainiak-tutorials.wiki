@@ -35,12 +35,13 @@ with
 <a href="https://mybinder.org/v2/gh/bokeh/bokeh-notebooks/master?filepath=tutorial%2F00%20-%20Introduction%20and%20Setup.ipynb">some tutorial notebooks</a>
 
 
-### Cluster related stuff
+### Cluster related information.
+We have collected a few links to help with running on clusters. We also list university specific sites to help with cluster information on your campus.
+
 - job scheduling 
     - slurm (used @ princeton) <a href="https://slurm.schedmd.com/quickstart.html">quick reference</a>
-- cluster access 
-    - for the adroit ondemand system, please refer to the 
-<a href="https://github.com/NEU480/organization/wiki/cluster-access">cluster access wiki page</a>
+- cluster access: [Princeton](<a href="https://github.com/NEU480/organization/wiki/cluster-access">cluster access wiki page</a>)
+
 - shell scripting
     - <a href="https://www.learnshell.org/">learnshell</a>: interactive tutorial for unix shell
 - text editor 
