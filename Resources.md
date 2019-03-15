@@ -40,7 +40,7 @@ We have collected a few links to help with running on clusters. We also list uni
 
 - job scheduling 
     - slurm (used @ princeton) <a href="https://slurm.schedmd.com/quickstart.html">quick reference</a>
-- cluster access: (<a href="https://github.com/NEU480/organization/wiki/cluster-access">Princeton</a>)
+- cluster access: <a href="https://github.com/NEU480/organization/wiki/cluster-access">Princeton</a>
 
 - shell scripting
     - <a href="https://www.learnshell.org/">learnshell</a>: interactive tutorial for unix shell
