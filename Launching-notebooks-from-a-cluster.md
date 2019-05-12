@@ -2,7 +2,7 @@
 
 
 
-Make sure you have a userid on the and that it is activated. 
+Make sure you have a userid on the server/cluster and that it is activated. 
 
 If you are working off-campus, you will need to setup a secure remote access VPN. Information on how to configure secure remote access can be found on your university/organization IT webpage. 
 
