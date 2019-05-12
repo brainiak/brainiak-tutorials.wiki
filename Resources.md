@@ -13,7 +13,7 @@
 - jupyter notebook 
     - <a href="https://jupyter.readthedocs.io/en/latest/install.html">installation</a>
     - <a href="https://mybinder.org/v2/gh/ipython/ipython-in-depth/master?filepath=binder/Index.ipynb">online interactive tutorial about python notebook</a>
-    - <a href="https://mybinder.org/v2/gh/jdwittenauer/ipython-notebooks/master">a bunch notebook tutorials about general python stuff, plotting, machine learning, etc.</a>
+    - <a href="https://mybinder.org/v2/gh/jdwittenauer/ipython-notebooks/master">a bunch of notebook tutorials about general python stuff, plotting, machine learning, etc.</a>
 
 
 
