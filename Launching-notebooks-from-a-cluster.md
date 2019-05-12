@@ -35,7 +35,7 @@ You are successfully connected to your cluster. Congrats!
 Jupyter tunnels are wonderful things that allow you to run code on a cluster without the sluggishness of an interactive session. 
 
 
-3. *Start tunnel:* To initiate a tunnel, run the script:  `./run_jupyter_reomote_server.sh`. Note: this script will not run if you do not have execute permissions (execute the following command in the folder where you have the script stored: `chmod 711 run_jupyter_remote_server.sh`). It will print out a bunch of information needed to open the jupyter tunnel (see screen shot below).
+3. *Start tunnel:* To initiate a tunnel, run the script:  `./run_jupyter_remote_server.sh`. Note: this script will not run if you do not have execute permissions (execute the following command in the folder where you have the script stored: `chmod 711 run_jupyter_remote_server.sh`). It will print out a bunch of information needed to open the jupyter tunnel (see screen shot below).
 ![](https://github.com/NEU480/organization/blob/master/auditors/Princeton_scotty.jpg)
 
 Reference the above information for the following steps. 
