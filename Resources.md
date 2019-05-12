@@ -49,6 +49,8 @@ We have collected a few links to help with running on clusters. We also list uni
 
 
 ### fMRI
+- Python tutorials on fMRI preprocessing, General Linear Model (highly recommended)
+    - <a href="https://dartbrains.org/intro">DartBrains</a> by Luke Chang (2019)
 - general intro 
     - <a href="https://cbmm.mit.edu/fmri-bootcamp">fMRI bootcamp</a>, 
 by Rebecca Saxe (2017)
@@ -56,7 +58,6 @@ by Rebecca Saxe (2017)
 by Nancy Kanwisher (2018)
 - preprocessing 
     - <a href="https://fsl.fmrib.ox.ac.uk/fsl/fslwiki">FSL</a>
-    - <a href="https://dartbrains.org/intro">DataBrains</a> by Luke Chang (2019)
 - <a href="http://gallantlab.org/brainviewer/sulcigyri/">brain viewer</a>, from gallantlab
 - python packages
     - <a href="https://nilearn.github.io/">nilearn</a>: 
