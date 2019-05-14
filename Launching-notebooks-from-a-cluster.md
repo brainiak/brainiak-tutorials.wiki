@@ -40,7 +40,7 @@ Jupyter tunnels are wonderful things that allow you to run code on a cluster wit
 
 Reference the above information for the following steps. 
 
-4. *Initiate local connection:* In a second terminal window, copy and paste the ssh key that this command outputs. This terminal may ask for your password to login to the cluster (if you have saved your password then it will not react, but that is fine). 
+4. *Initiate local connection:* In a second terminal window, copy and paste the ssh-tunnel command that this command outputs. This terminal may ask for your password to login to the cluster (if you have saved your password then it will not react, but that is fine). 
 
 
 5. *Point browser to notebook:* In your browser copy the url (beginning with localhost) and paste it in your browser, along with the numbers after it. If prompted for a password or login token, go back to your first terminal window. You should now see a prompt that says "Copy/paste this URL into your browser...". At the end of the url, it should say "token=" followed by a long alphanumeric code. Copy the alphanumeric code *only* and paste into the login token field in your browser window. This will open you in a notebook directory tree. 
