@@ -25,7 +25,7 @@ You are successfully connected to your cluster. Congrats!
 
 ### Make sure you have the tutorials installed and scripts configured. If you have already completed this task, proceed to [Jupyter Tunnel](#jupyter-tunnel)
 
-1. Clone the BrainIAK Tutorials repo to your current directory, type `git clone https://github.com/brainiak/tutorials.git`
+1. Clone the BrainIAK Tutorials repo to your current directory, type `git clone https://github.com/brainiak/brainiak-tutorials.git`
 
 2. Edit the `run_jupyter_slurm.sh` using a text editor (e.g. vim) and enter the modules you need to run BrainIAK on your cluster via the module load statements. 
 
